@@ -1,16 +1,22 @@
-# Medicita Contigo 2.1
+# MediCita Contigo 2.1
 
-**Menos horas perdidas, más oportunidades de atención.**
+Prototipo web para reasignar horas médicas que quedan libres tras una cancelación. El paciente puede avisar que no asistirá, administración ofrece el cupo a alguien en lista de espera y recepción registra la llegada. La agenda es independiente de los sistemas oficiales de salud.
 
-Aplicación independiente de gestión administrativa de reservas, cancelaciones, espera y recuperación de cupos. Conserva la mascota Con Tigo y reutiliza los patrones de reservas y permisos de Medicita con una estructura modular.
+[Probar la demo sin cuenta](https://nemito27.github.io/medicita-contigo/?demo=1) · [Ver la arquitectura](docs/ARQUITECTURA.md) · [Explorar las pruebas](tests/) · [Portafolio de Benjamín Huechuqueo](docs/PORTAFOLIO.md)
 
-Es un prototipo avanzado para evaluación y presentaciones. Actualmente no está conectado con agendas oficiales de CESFAM, Telesalud ni plataformas del Estado. Una reserva o cancelación afecta únicamente a este sistema.
+## Cómo probar una reasignación
 
-[Abrir la aplicación publicada](https://nemito27.github.io/medicita-contigo/) · [Código y revisión de la actualización](https://github.com/Nemito27/medicita-contigo/pull/1)
+1. En la demo, selecciona el primer paciente en **Ver como**. En **Mis horas**, abre su próxima reserva, elige **No podré asistir** y confirma la cancelación.
+2. Cambia a **Administración**. En **Recuperar cupos**, busca la hora liberada y envía la oferta a la persona compatible de la lista de espera.
+3. Cambia al segundo paciente y acepta la oferta desde **Avisos**. Verás la nueva reserva en **Mis horas**.
+
+La demo guarda los cambios en tu navegador y utiliza datos ficticios. El [guion de presentación](docs/PRESENTACION.md) continúa hasta el registro de asistencia y muestra cuándo el informe cuenta el cupo como recuperado.
+
+**Tecnologías.** JavaScript y Vite para la interfaz, Supabase y PostgreSQL para autenticación, permisos y reservas. La lógica del cliente y las operaciones de base de datos tienen [pruebas automatizadas](tests/).
 
 ## Actualización de noviembre de 2026
 
-La actualización incorpora **Mis coronitas** (niveles, seis misiones, galardones e historial), **Comunidad** opcional con alias, **Personas y coronitas** para administración, comentarios moderados de boxes y llamados visuales privados con respuesta. Las coronitas son simbólicas y no modifican la prioridad de atención.
+La [actualización 2.1](https://github.com/Nemito27/medicita-contigo/pull/1) incorpora **Mis coronitas** (niveles, seis misiones, galardones e historial), **Comunidad** opcional con alias, **Personas y coronitas** para administración, comentarios moderados de boxes y llamados visuales privados con respuesta. Las coronitas son simbólicas y no modifican la prioridad de atención.
 
 La agenda ficticia de los [días 3](https://nemito27.github.io/medicita-contigo/?demo=1&dataset=december-2026&day=2026-12-03), [4](https://nemito27.github.io/medicita-contigo/?demo=1&dataset=december-2026&day=2026-12-04) y [5 de diciembre de 2026](https://nemito27.github.io/medicita-contigo/?demo=1&dataset=december-2026&day=2026-12-05) contiene 528 cupos, 12 profesionales, ocho boxes y 120 pacientes inventados, separados de las cuentas y reservas reales. La plantilla se conserva en el servidor; las acciones de la demostración siguen siendo una simulación persistida en ese navegador.
 
