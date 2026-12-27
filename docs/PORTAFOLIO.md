@@ -1,6 +1,6 @@
 # Benjamín Huechuqueo · Portafolio
 
-Soy estudiante de Ingeniería Civil en Computación e Informática de la Universidad Mayor, en Santiago de Chile. Terminé cuarto año y busco una **Práctica Profesional II de 323 horas** en desarrollo de software, datos o inteligencia artificial. Tengo disponibilidad preferente desde el **11 de enero de 2027**, con flexibilidad.
+Curso el **quinto año de Ingeniería Civil en Computación e Informática** en la Universidad Mayor. Busco una **Práctica Profesional II de 323 horas** en desarrollo de software, datos o inteligencia artificial. Tengo **disponibilidad inmediata** para trabajar en modalidad híbrida, remota o presencial en Santiago.
 
 ## MediCita Contigo · Gestión de horas médicas
 
@@ -32,7 +32,11 @@ Con Víctor Santana procesamos 20 millones de transacciones simuladas y comparam
 | 8 hilos con una suma compartida por registro válido | 3.308,04 ms |
 | 8 hilos con subtotales locales | 398,52 ms |
 
-En mi computador, la versión con subtotales fue **5,93 veces más rápida que la secuencial**. Verificamos que las 35 corridas medidas entregaran exactamente la misma suma y el mismo conteo. El resultado me mostró cuánto puede costar que ocho hilos compitan por actualizar la misma variable.
+Mi aporte fue realizar las mediciones en mi computador y entregar los archivos CSV de las corridas y el resumen, junto con el registro de consola. Las 35 corridas conservaron la suma y el conteo. En ese equipo, ocho hilos con una suma compartida tardaron más que la versión secuencial. Al acumular subtotales por hilo, el tiempo bajó a 398,52 ms, una aceleración de **5,93 veces** frente a la versión secuencial.
+
+## Clasificación de compras con BigQuery ML
+
+En un laboratorio guiado de Google Cloud consulté con SQL datos de comercio electrónico y evalué un modelo de clasificación para predecir qué visitantes realizarían una compra. El modelo obtuvo un **área bajo la curva ROC (AUC) de 0,724**. Esta métrica resume qué tan bien el modelo ordena a los visitantes que compran por encima de quienes no compran al variar el umbral de decisión.
 
 ## Experiencia y formación
 
